@@ -1,0 +1,793 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'Gentium Book Basic';
+    src: url('../fonts/GentiumBookBasic-Bold.eot');
+    src: url('../fonts/GentiumBookBasic-Bold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/GentiumBookBasic-Bold.woff2') format('woff2'),
+        url('../fonts/GentiumBookBasic-Bold.woff') format('woff'),
+        url('../fonts/GentiumBookBasic-Bold.ttf') format('truetype'),
+        url('../fonts/GentiumBookBasic-Bold.svg#GentiumBookBasic-Bold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+.center {
+    margin: 0 auto;
+    width: 80%;
+
+}
+
+.flex_container,
+.flex-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+}
+
+header {
+    background-image: url(../img/bg.png);
+    background-size: cover;
+    padding: 30px 0 200px;
+
+    nav {
+        width: 60%;
+    }
+
+    ul,
+    ol {
+        list-style-type: none;
+    }
+
+    ul {
+        width: 80%;
+
+        a {
+
+            font-size: 21px;
+            color: #ffffff;
+            font-weight: 700;
+            font-family: "Gentium Book Basic";
+            text-decoration: none;
+
+        }
+    }
+
+    ol {
+        width: 15%;
+    }
+
+
+
+    h1 {
+        opacity: 0.922;
+        width: 970px;
+        font-size: 90px;
+        color: #ffffff;
+        font-weight: 400;
+        font-family: "Yeseva One";
+        text-align: center;
+        filter: drop-shadow(0.469px 0.883px 1px rgba(1, 1, 1, 0.64));
+        margin: 120px auto 0;
+
+    }
+
+    .black {
+        padding: 10px 30px;
+        background-color: rgba(0, 0, 0, 0.5);
+        border: none;
+        color: #ffffff;
+        transition: 0.5s;
+        margin-top: 30px;
+
+        &:hover {
+            background-color: rgba(0, 0, 0, 0.1);
+
+        }
+    }
+
+    .white {
+        padding: 10px 30px;
+        background-color: rgba(255, 255, 255, 0.5);
+        border: none;
+        color: #ffffff;
+        transition: 0.5s;
+        margin-top: 30px;
+
+        &:hover {
+            background-color: rgb(255, 253, 253);
+            color: black;
+
+        }
+    }
+
+
+}
+
+
+
+
+
+
+
+
+.text_center {
+    text-align: center;
+
+    .decor {
+        margin-top: 20px;
+
+    }
+}
+
+.w-50 {
+    width: 50%;
+
+}
+
+#just {
+    background-image: url(../img/just_bg.png);
+    background-size: cover;
+    padding-top: 100px;
+    padding-bottom: 70px;
+
+    h2 {
+
+        font-size: 36px;
+        line-height: 24px;
+        color: #cc9900;
+        font-weight: 400;
+        font-family: "Yeseva One";
+    }
+
+
+
+    .div {
+        padding-top: 15px;
+        padding-bottom: 25px;
+    }
+
+    .men {
+        padding-top: 50px;
+    }
+}
+
+#sec2 {
+    background-image: url(../img/bgggg.png);
+    padding: 100px 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+
+
+
+    h3 {
+
+        font-size: 36px;
+        color: #ffffff;
+        font-weight: 400;
+        font-family: "Yeseva One";
+        text-align: center;
+        padding-bottom: 15px;
+    }
+
+    .dark {
+
+        background-color: rgba(0, 0, 0, 0.5);
+        padding: 80px;
+        text-align: center;
+
+    }
+
+
+
+    p {
+
+        font-size: 16px;
+        line-height: 24px;
+        color: #ffffff;
+        font-weight: 400;
+        font-family: "Lato";
+        text-align: center;
+        padding-top: 25px;
+        padding-bottom: 65px;
+    }
+
+
+
+
+}
+
+#sec3 {
+    background-image: url(../img/bgx.png);
+    padding: 100px 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    .guest {
+        background-color: rgba(0, 0, 0, 0.7);
+        text-align: center;
+        padding: 70px;
+        width: 70%;
+        margin: 0 auto;
+
+
+
+
+        h2 {
+
+            font-size: 36px;
+            color: #ffffff;
+            font-weight: 400;
+            font-family: "Yeseva One";
+            margin-bottom: 20px;
+
+        }
+
+
+    }
+
+    .p {
+
+
+        font-size: 25px;
+        line-height: 45px;
+        color: #dde0df;
+        font-weight: 700;
+        font-family: "Gentium Book Basic";
+        padding: 20px 0;
+
+        img {
+            padding: 0 20px;
+        }
+
+    }
+
+    .p2 {
+        font-size: 20px;
+        color: #dde0df;
+        font-weight: 700;
+        font-family: "Gentium Book Basic";
+        padding: 20px 0;
+    }
+}
+
+footer {
+    background-color: black;
+    text-align: center;
+    padding: 50px;
+
+    .div1,
+    .div2,
+    .div3 {
+        width: 33.3%;
+    }
+
+    .vb7 {
+        display: inline-block;
+        padding: 25px 0;
+
+
+    }
+
+    .div1 {
+        h2 {
+            font-size: 21px;
+            line-height: 24px;
+            color: #fefefe;
+            font-weight: 400;
+            font-family: "Yeseva One";
+        }
+
+        .p7 {
+
+            font-size: 16px;
+            line-height: 24px;
+            color: #ffffff;
+            font-weight: 400;
+            font-family: "Open Sans";
+
+        }
+    }
+
+    .div2 {
+        h2 {
+            font-size: 21px;
+            line-height: 24px;
+            color: #fefefe;
+            font-weight: 400;
+            font-family: "Yeseva One";
+        }
+
+        .p77 {
+            font-size: 16px;
+            line-height: 24px;
+            color: #ffffff;
+            font-weight: 400;
+            font-family: "Open Sans";
+            text-align: center;
+        }
+
+        .cards {
+            display: inline-block;
+            padding-top: 50px;
+        }
+
+
+
+    }
+
+    .div3 {
+        h2 {
+            font-size: 21px;
+            line-height: 24px;
+            color: #fefefe;
+            font-weight: 400;
+            font-family: "Yeseva One";
+        }
+
+        .p777 {
+            font-size: 16px;
+            line-height: 24px;
+            color: #ffffff;
+            font-weight: 700;
+            font-family: "Open Sans";
+            text-align: center;
+
+        }
+
+        .icons {
+            display: inline-block;
+            padding-top: 50px;
+        }
+    }
+}
+
+#menu {
+    background-image: url(../img/menu.bg.png);
+    padding: 100px 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    .menu1,
+    .menu2 {
+        width: 48%;
+    }
+
+    .menu1 {
+
+        h2 {
+
+            font-size: 36px;
+            line-height: 24px;
+            color: #cc9900;
+            font-weight: 400;
+            font-family: "Yeseva One";
+            padding-bottom: 30px;
+
+        }
+
+    }
+
+    .menu2 {
+
+        h2 {
+            font-size: 36px;
+            line-height: 24px;
+            color: #cc9900;
+            font-weight: 400;
+            font-family: "Yeseva One";
+            padding-bottom: 30px;
+        }
+    }
+
+    .menu_item {
+        padding: 5px;
+        margin-top: 20px;
+    }
+
+    .brd {
+        border: 1px solid #c8a131;
+        position: relative;
+    }
+
+    .special {
+        background-color: #c8a131;
+        color: #ffffff;
+        padding: 5px 10px;
+        position: absolute;
+        right: 0;
+        top: -29px;
+    }
+
+    .f_container {
+        display: flex;
+        justify-content: space-between;
+        border-bottom: 1px solid #c89f2d;
+        padding-bottom: 10px;
+
+        p {
+
+            font-size: 21px;
+            line-height: 24px;
+            color: #c89f2d;
+            font-weight: 400;
+            font-family: "Yeseva One";
+
+        }
+
+    }
+
+    .text {
+
+
+        font-size: 16px;
+        line-height: 24px;
+        color: #4c4c4c;
+        font-weight: 400;
+        font-family: "Yeseva One";
+        padding-top: 10px;
+
+
+
+    }
+
+}
+
+#reserv {
+    background-image: url(../img/reserv-bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 50px 0;
+
+    .imgs {
+        width: 50%;
+
+        img {
+            width: 45%;
+            height: 450px
+        }
+    }
+
+
+    .reserv1 {
+        padding-right: 30px;
+    }
+
+    .block {
+        width: 45%;
+
+        h2 {
+
+            font-size: 36px;
+            line-height: 24px;
+            color: #cc9900;
+            font-weight: 400;
+            font-family: "Yeseva One";
+
+
+        }
+
+        .dv {
+            padding-top: 30px;
+        }
+
+        .p {
+            font-size: 16px;
+            line-height: 24px;
+            color: #4c4c4c;
+            font-weight: 400;
+            font-family: "Lato";
+            padding-top: 20px;
+            width: 415px;
+            margin: 0 auto;
+
+        }
+
+    }
+
+    form {
+        .item {
+            width: 50%;
+
+            label {
+
+                font-size: 14px;
+                color: #c9a131;
+                font-weight: 700;
+                font-family: "Open Sans";
+                padding: 10px 0;
+                display: inline-block;
+            }
+
+            input {
+                width: 190px;
+                height: 30px;
+                border: 1px solid rgb(224, 224, 224);
+                padding: 5px;
+                display: inline-block;
+
+            }
+
+        }
+
+        button {
+            border: none;
+            background-color: #c8a131;
+            width: 190px;
+            height: 30px;
+            color: #ffffff;
+            display: inline-block;
+            margin-top: 20px;
+            margin-left: 144px;
+
+        }
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* @media ----------------------- */
+@media screen and (max-width: 1400px) {
+    .flex-container {
+        flex-wrap: wrap;
+
+        flex-direction: column;
+        align-content: center;
+    }
+
+    header nav {
+        width: 70%;
+    }
+
+}
+
+@media screen and (max-width: 1200px) {
+    header nav {
+        width: 80%;
+    }
+
+    header h1 {
+        font-size: 80px;
+        width: 100%;
+    }
+
+    #reserv {
+        .block {
+            width: 50%;
+        }
+
+        .imgs {
+            img {
+                height: 400px;
+
+            }
+        }
+    }
+
+
+
+}
+
+@media screen and (max-width: 1000px) {
+    header nav {
+        width: 90%;
+
+    }
+
+
+    header h1 {
+        font-size: 60px;
+        margin-top: 50px;
+    }
+
+    header {
+        padding: 30px 0;
+    }
+
+    #just {
+        .flex_container {
+            flex-direction: column;
+
+            .w-50 {
+                width: 100%;
+            }
+        }
+
+    }
+
+    #sec2 {
+        margin: 20px 0;
+
+        .w-50 {
+            width: 100%;
+        }
+
+        .dark {
+            padding: 20px;
+        }
+
+        .img1 {
+            img {
+                width: 80%;
+            }
+        }
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    #reserv {
+        h2 {
+            margin-top: 10px;
+        }
+
+        .flex_container {
+            flex-direction: column;
+            align-items: center;
+
+            .imgs {
+                img {
+                    height: 300px;
+                }
+
+            }
+        }
+
+        form {
+
+
+            button {
+                margin-left: 0;
+
+            }
+        }
+    }
+
+}
+
+
+@media screen and (max-width: 900px) {
+    #menu .flex_container {
+        flex-direction: column;
+        align-items: center;
+        .menu1,.menu2{
+            width: 100%;
+        }
+    }
+        footer {
+            .flex_container {
+                flex-direction: column;
+                align-items: center;
+
+                .div1,
+                .div2,
+                .div3 {
+                    width: 50%;
+                }
+
+                .vb7 {
+                    width: 100%;
+                }
+            }
+        }
+
+    }
+
+    @media screen and (max-width: 700px) {
+        #sec3 {
+            padding: 20px 0;
+
+            .guest {
+                width: 90%;
+                padding: 20px;
+            }
+        }
+
+        #reserv {
+
+            .imgs,
+            .block {
+                width: 100%;
+            }
+
+            .flex_container {
+                .imgs {
+                    img {
+                        height: 250px;
+                    }
+                }
+            }
+
+            .block {
+
+                .p {
+                    width: 100%;
+                }
+            }
+
+        }
+    }
+
+    @media screen and (max-width: 600px) {
+        header h1 {
+            font-size: 40px;
+
+        }
+
+    }
+
+    @media screen and (max-width: 400px) {
+        #just {
+            padding: 20px 0;
+
+            h2 {
+                line-height: 30px;
+            }
+        }
+
+        #sec3 {
+            .vb2 {
+                width: 90%;
+            }
+        }
+
+        footer {
+            .flex_container {
+
+                .div1,
+                .div2,
+                .div3 {
+                    width: 100%;
+                }
+
+            }
+        }
+    }
